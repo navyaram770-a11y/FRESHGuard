@@ -1,0 +1,11 @@
+{
+  "name": "FreshGuard",
+  "description": "Real-time pantry freshness tracker, AI photo freshness analyzer, barcode scanner, supermarket hub, email alerts, and interactive step-by-step cooking video coach.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
